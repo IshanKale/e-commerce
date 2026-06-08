@@ -1,0 +1,8 @@
+{
+  "name": "ShopNow",
+  "description": "A beginner-friendly e-commerce web application similar to Amazon or Flipkart, complete with pages for browsing, product details, cart, checkout, profile, wishlist, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,4 +1,5 @@
 # 🛍️ ShopNow - Full-Stack E-Commerce Platform
+(demo - https://e-commerce-smoky-sigma.vercel.app/)
 
 A production-ready, highly optimized E-Commerce web application built using the MERN stack (MongoDB, Express, React, Node.js). It features secure JWT authentication, an admin dashboard, a dual-option checkout system, and a mathematically secure verified-review engine.
 

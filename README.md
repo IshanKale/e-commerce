@@ -76,21 +76,26 @@ These diagrams map out the exact data flow and architectural handshakes between 
 ## 1. Authentication Service Sequence
 
 This details the flow of a user logging into the platform, securely generating a JSON Web Token (JWT), and saving it to the client state.
+<img width="907" height="890" alt="Screenshot from 2026-06-08 09-51-49" src="https://github.com/user-attachments/assets/681a7d85-351e-4929-b9da-5c123eeb36c5" />
 
 
 ## 2. Product Catalog & Pagination Sequence
 
 This illustrates how the frontend retrieves the catalog, how the backend calculates pagination, and how stock sorting is natively executed by the database.
+<img width="1153" height="836" alt="Screenshot from 2026-06-08 09-52-31" src="https://github.com/user-attachments/assets/16bb3099-a922-486e-aa55-6a7a09077fb3" />
 
 
 ## 3. Order & Checkout Sequence
 
 This demonstrates the order pipeline, specifically highlighting the mock payment flow and how the system depletes inventory stock safely.
+<img width="987" height="838" alt="Screenshot from 2026-06-08 09-53-13" src="https://github.com/user-attachments/assets/5327bc43-f5dd-4466-bccb-10790e032d88" />
 
 
 ## 4. Verified Reviews System Flow
 
 This maps the strict security checks the backend performs before allowing a user to rate a product, ensuring fake reviews cannot be submitted.
+<img width="1261" height="901" alt="Screenshot from 2026-06-08 09-58-39" src="https://github.com/user-attachments/assets/f55298b6-647a-4667-80cd-29f448f10d3b" />
+
 
 
 ---

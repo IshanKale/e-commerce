@@ -104,7 +104,7 @@ export default function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2.5">
                 <FaMapMarkerAlt className="w-4 h-4 text-blue-650 mt-1 flex-shrink-0" />
-                <span className="text-slate-500">128 Tech Park Hub, Bengaluru, Karnataka, 560001, India</span>
+                <span className="text-slate-500">VIT college, Pune, Maharashtra, 411037, India</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <FaPhoneAlt className="w-4 h-4 text-blue-650 flex-shrink-0" />

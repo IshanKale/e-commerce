@@ -55,7 +55,7 @@ npm install
 ```
 *(Optional)* Create a `.env` file in the `frontend` folder if your backend is running on a different port:
 ```env
-VITE_API_BASE_URL=http://localhost:5000/api
+VITE_API_URL=http://localhost:5000
 ```
 Start the frontend interface:
 ```bash
